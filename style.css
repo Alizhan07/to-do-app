@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 360px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+h1 {
+    text-align: center;
+}
+
+label {
+    font-weight: bold;
+}
+
+#dateInput {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.input-box {
+    display: flex;
+    gap: 5px;
+}
+
+input {
+    padding: 8px;
+    flex: 1;
+}
+
+.add-btn, #parentBtn, #logoutBtn {
+    width: 100%;
+    margin-top: 6px;
+    padding: 8px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #eee;
+    margin-top: 8px;
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-text {
+    cursor: pointer;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.7;
+}
+
+li button {
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 4px 6px;
+}
+
+#counter {
+    text-align: center;
+    font-weight: bold;
+}
+
+#stats {
+    background: #f0f0f0;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#weeklyReport {
+    background: #eef;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+#parentStatus {
+    text-align: center;
+    color: green;
+    font-size: 14px;
+}
+#childrenList button {
+    width: 100%;
+    margin-top: 6px;
+    padding: 8px;
+    cursor: pointer;
+}
+select, input, button {
+    width: 100%;
+    margin-top: 6px;
+    padding: 8px;
+}
+
+hr {
+    margin: 15px 0;
+}

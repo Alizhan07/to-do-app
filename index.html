@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>⏰ To-Do List</h1>
+
+    <!-- Регистрация -->
+    <div id="register">
+        <h3>Регистрация</h3>
+        <input type="text" id="regName" placeholder="Имя">
+        <input type="password" id="regPass" placeholder="Пароль">
+        <button onclick="register()">Зарегистрироваться</button>
+    </div>
+
+    <!-- Вход -->
+    <div id="login">
+        <h3>Вход</h3>
+        <select id="loginName"></select>
+        <input type="password" id="loginPass" placeholder="Пароль">
+        <button onclick="login()">Войти</button>
+    </div>
+
+    <hr>
+
+    <button id="parentBtn">Режим родителя</button>
+    <button id="logoutBtn" style="display:none;">Выйти</button>
+    <p id="status"></p>
+
+    <!-- Родитель -->
+    <div id="parentPanel" style="display:none;">
+        <h3>Дети:</h3>
+        <div id="childrenList"></div>
+    </div>
+
+    <!-- Приложение -->
+    <div id="app" style="display:none;">
+        <label>Дата:</label>
+        <input type="date" id="dateInput">
+
+        <p id="counter">Выполнено: 0 / 0</p>
+
+        <div id="weeklyReport"></div>
+
+        <div class="input-box">
+            <input type="time" id="timeInput">
+            <input type="text" id="taskInput" placeholder="Введите задачу">
+        </div>
+
+        <button onclick="addTask()">Добавить</button>
+        <ul id="taskList"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
